@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "nombre": "Ajedrez",
+    "precio": 59000,
+    "img": "img/Ajedrez.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "Backgammon",
+    "precio": 45000,
+    "img": "img/Backgammon.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "Monopoly",
+    "precio": 35000,
+    "img": "img/monopoly.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "Rummicub",
+    "precio": 38000,
+    "img": "img/rummicub.jpg"
+  },
+  {
+    "id": "5",
+    "nombre": "Scrabble",
+    "precio": 33000,
+    "img": "img/scrabble.jpg"
+  }
+]
